@@ -1,6 +1,4 @@
 failure,inspector_id,material_flexibility,structural_mass_ratio,recent_precipitation,infrastructure_age,surface_debris,vibration_exposure,asset_density,inspection_season,inspection_window,moisture_stress
-0 1,1 2 3 4 5 6 7 8 9 10 11,continuous,continuous,continuous,continuous,continuous,continuous,continuous,autumn spring summer winter,afternoon morning night,continuous
-class,meta,,,,,,,,,,
 1,5,31.7626,12.892,4.71106,71.4806,9.42964,5.17709,2.9944,summer,afternoon,0.06
 0,7,30.7702,11.8356,3.31589,60.3009,8.65564,4.92762,2.6808,spring,morning,0.01
 0,6,31.5913,11.7383,2.42556,56.368,9.01714,4.91095,2.5294,autumn,night,0.02
